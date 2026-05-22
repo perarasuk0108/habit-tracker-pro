@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Habit Tracker Pro</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="notification"></div>
+
+    <div class="dashboard">
+
+        <!-- SIDEBAR -->
+        <div class="sidebar">
+
+            <h2>🔥 HabitPro</h2>
+
+            <ul>
+                <li>🏠 Dashboard</li>
+                <li>📊 Analytics</li>
+                <li>🏆 Achievements</li>
+                <li>⚙️ Settings</li>
+            </ul>
+
+        </div>
+
+        <!-- MAIN CONTENT -->
+        <div class="main-content">
+
+            <div class="top-bar">
+
+    <h1>Habit Tracker Dashboard</h1>
+
+    <button id="themeToggle">🌙 Dark Mode</button>
+<div class="theme-buttons">
+
+    <button onclick="changeTheme('blue')" class="theme-circle blue-btn"></button>
+
+    <button onclick="changeTheme('purple')" class="theme-circle purple-btn"></button>
+
+    <button onclick="changeTheme('green')" class="theme-circle green-btn"></button>
+
+    <button onclick="changeTheme('red')" class="theme-circle red-btn"></button>
+
+    <button onclick="changeTheme('default')" class="theme-circle default-btn"></button>
+
+</div>
+</div>
+
+            <!-- INPUT -->
+            <div class="input-section">
+
+                <input type="text" id="habitInput" placeholder="Enter habit">
+
+                <button onclick="addHabit()">Add Habit</button>
+
+            </div>
+<div class="search-box">
+
+    <input type="text" id="searchInput" placeholder="🔍 Search habits">
+
+</div>
+
+            <!-- STATS -->
+            <div class="stats-container">
+
+                <div class="card">
+                    <h3>✅ Completed</h3>
+                    <span id="completedCount">0</span>
+                </div>
+
+                <div class="card">
+                    <h3>🔥 Active Habits</h3>
+                    <span id="activeCount">0</span>
+                </div>
+             <div class="card">
+    <h3>🧠 Productivity</h3>
+    <span id="productivityScore">0%</span>
+</div>
+<div class="card">
+    <h3>🔥 Longest Streak</h3>
+    <span id="longestStreak">0</span>
+</div>
+<div class="card">
+    <h3>🏆 Total Completions</h3>
+    <span id="totalCompletions">0</span>
+</div>
+<div class="card">
+    <h3>🏆 Most Consistent</h3>
+    <span id="bestHabit">None</span>
+</div>
+
+            </div>
+
+            <!-- TABLE -->
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>Habit</th>
+                        <th>Streak</th>
+                        <th>Last Completed</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+
+                </thead>
+
+                <tbody id="habitTable"></tbody>
+
+            </table>
+<div class="achievement-box">
+<div class="calendar-box">
+<div class="ai-box">
+
+    <h2>🧠 AI Habit Suggestions</h2>
+
+    <p id="aiSuggestion">Start completing habits to get AI suggestions!</p>
+
+</div>
+
+    <h2>📅 Weekly Progress</h2>
+
+    <div class="calendar-days" id="calendarDays"></div>
+</div>
+
+    <h2>🏆 Achievements</h2>
+
+    <div id="badges"></div>
+
+</div>
+
+<div class="chart-container">
+
+    <canvas id="habitChart"></canvas>
+
+</div>
+
+        </div>
+
+    </div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<audio id="successSound" src="sounds/success.mp3"></audio>
+
+<audio id="notificationSound" src="sounds/notification.mp3"></audio>   
+ <script src="script.js"></script>
+
+</body>
+
+</html>
